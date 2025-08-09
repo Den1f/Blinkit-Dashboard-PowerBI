@@ -12,9 +12,9 @@ Welcome to my Power BI dashboard project built using Blinkit’s sales dataset. 
 -  **Product Performance** – Ranking of item types by total sales
 -  **Average Rating & Sales** – Ratings and sales performance across outlet types
 -  **Outlet Analysis**:
-  - Size-wise distribution (Small, Medium, Large)
-  - Location-wise performance (Tier 1, Tier 2, Tier 3)
-  - Establishment trend from 2010 to 2022
+    - Size-wise distribution (Small, Medium, Large)
+    - Location-wise performance (Tier 1, Tier 2, Tier 3)
+    - Establishment trend from 2010 to 2022
 -  **Fat Content Distribution** – Comparison between low-fat and regular products
 -  **Filters Panel** – Slicers for Outlet Type, Size, Item Type, and Location
 
